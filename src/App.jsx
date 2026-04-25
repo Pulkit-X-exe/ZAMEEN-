@@ -5,7 +5,7 @@ import Navbar from './components/layout/Navbar';
 import Home from './pages/Home';
 import PropertyDetail from './pages/PropertyDetail';
 import Dashboard from './pages/Dashboard';
-import Footer from './components/layout/footer';
+import Footer from './components/layout/Footer';
 
 
 function App() {
